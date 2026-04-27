@@ -1,0 +1,19 @@
+
+label{
+    color: rgb(19, 2, 2);
+}
+
+div{
+    margin-left: 200px;
+    padding: 15px;
+}
+
+input[type=number]:focus,input[type=submit]{
+    background-color: rgb(235, 129, 24);
+    outline: none;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: larger;
+    padding-left: 10px;
+    text-align: center;
+    text-decoration: none;
+}

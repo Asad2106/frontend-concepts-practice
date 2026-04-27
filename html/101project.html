@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Project </title>
+    <style >
+       
+        h1{
+            background-color: rgb(29, 123, 204);
+            background: linear-gradient(lightblue,rgb(255, 240, 28));
+            color: black;
+            padding: 20px;
+            text-align: center;
+            text: shadow 10px;
+        
+        }
+
+        .thing-grid{
+            text-align: center;
+                display: grid;
+                grid-template-columns: repeat(auto-fit,minmax(120px,1fr));
+                gap: 20px;
+                padding-top: 20px;
+                background-color: aliceblue;
+
+        }
+                
+    
+
+            .thing{
+                box-shadow: 0 0 5px rgba(0,0, 0, 1);
+                background-color: aliceblue;
+                padding: 30px;
+            }
+                
+            .things{
+                text-align: center;
+                padding: 20px;
+                background-color: yellowgreen;
+                background:linear-gradient(rgb(69, 126, 240),rgb(230, 40, 226))
+            }
+
+        
+        .things{
+            background-color: aqua;
+        }
+        
+
+        .input-area{
+            background-color: aqua;
+            color: brown;
+            padding: 20px;
+            text-align: center;
+
+            
+        }
+    </style>
+</head>
+<body>
+   <div>
+     <section>
+        <header>
+            <center><h1>Asad Tasks</h1></center>
+        </header>
+    </section>
+   </div>
+
+    <div class="things">asks></div>
+        <div class="thing-grid">
+        <div class="thing">Waking up Early</div>
+        <div class="thing">Going for a Walk</div>
+        <div class="thing">Playing with Friends</div>
+        <div class="thing">Reading Book</div>
+        <div class="thing">Home work</div>
+       
+        </div>
+            
+    </div>
+       <br>
+       <br>
+
+
+    <div class="input-area">
+        <input type="text" id="taskInput" placeholder="Enter new task..."></input>
+        <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <u1 id="taskList"></u1>
+
+    <script src="/JavaScript/101project1.js"></script>
+
+
+</body>
+</html>

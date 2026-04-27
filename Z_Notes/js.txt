@@ -1,0 +1,222 @@
+JSON AND AJAX :
+
+Q-What is JSON?
+
+Q- What is Ajax?
+
+Q- What is JSON?
+
+- JavaScript Object Notation?
+
+- When we need to load a huge amount of real time data on webpage, then we need to use those data as json object. json object will provide data to load in webpages.
+
+    - Array Concept
+
+    - Loop
+
+    - EventListener in JavaScript
+
+    - Json Object writting style
+
+Q-What is Array in JavaScript?
+
+- here in JavaScript, an array is a special kind of variable which can hold more then one values with any type.
+
+Q-How to create array in JS?
+
+    - const car = ["BMW", "Hundai", "Skoda"];
+
+    - Array element indexed with zero(0); It means array element start index is 0;
+
+    const animal = ["Dog", "Cat", "Lion", "Tiger", "Elephant"];
+
+    animal[0]; -> it indicate Oth element value of array.
+
+- Syntax for writing Array in JS:-
+
+const array_name = [item1, item2, ...];
+
+Note: if you try to add let variable to use array element then follow below Syntax
+
+    const fruit = [];
+
+    fruit[0] = "Apple";
+
+    fruit[1] = "Banana";
+
+    fruit[2] = "Graphs";
+
+    fruit[3] = "Coconat";
+
+    let fruit1 = "Mango";
+
+    let fruit2 = "Banana";
+
+    let fruit3 = "Coconate";
+
+    let fruit4 = "Peanut";
+
+    cons fruit = [fruit1, fruit2, fruit3, fruit4];
+
+    // This is perfect example of hard work or no work
+
+- We have one more way to create array
+
+- Using JavaScript new Keyword with Array Object
+
+    for ex:
+
+    const vehicale = new Array("car", "Bike", "Bus", "Truck"); // While you are woking with ES6
+    onward.
+
+Q- Write an array in JavaScript to print all weak days with 
+
+bullet number points
+ 
+ print with Array....
+
+	0.Sunday
+	
+	1.Monday
+
+	2.Tuesday
+
+	3.Wednesday
+
+	4.Thursday
+
+	5.Friday
+
+	6.Saturday
+ 
+- created 5.2
+
+Q) How to add Array once it is created
+
+now we want to add pineapple to tha above fruit this is how we  
+
+do .....
+
+-  push is pre-defined method available in JavaScript
+
+- push is used to add in the array
+
+- Quest: how to add array elements once it is created?
+
+
+
+Q) What is undefined holes in array in JavaScript?
+
+- undefined holes means, An array element occupy indexed 
+
+
+position which is excceded array length.
+
+        const fruit = ["Banana", "Apple", "Mango"];// length of array = 3
+
+fruit[0] = "Banana";
+
+fruit[1] = "Apple";
+
+fruit[6] = "Pineapple"; // Trying forcefully put our element
+
+ on particular index
+
+fruit = ["Banana", "Apple", "Mango", #undefinedHoles, 
+
+#undefinedHoles, "Pineapple"]
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Q) What is Json?
+
+- JSON stands for JavaScript Object Notation, it is a lightweight data format used for storing and exchanging data between client(Browser) and server (localhost). It is easy to read and
+
+ write, making it popular for writing APIs (Application Interface). 
+
+- for json ex:-
+
+//Writing format of JSON
+
+{
+
+          "name": "Amit";
+
+           "age" : 22;
+                      "email":"amit@gmail.com";
+
+           "skills":["JavaScript", "HTML", "CSS"];// if you want to define array value to write JSON so you need to write within [ ] big bracket and within double quote.
+
+} // Open and Close braces is compulsory
+
+Important Point for JSON
+------------------------------
+	- it light weight human readable code.
+
+	- Uses key-value pairs.
+	
+	- It can easly converted into JavaScript Object.
+
+
+Object Conversion
+----------------------------
+               1. JSON to JavaScript Object.
+
+               2. JavaScript to JSON object.
+
+1)How to convert JSON to JavaScript Object?
+
+             - Here are codes to convert JSON to JS
+
+             let jsonString = '{"name":"Amit", "age":22}';
+
+             let jsonString = '{"name":"Amit", "age":22}';
+
+             let jsobj = JSON.parse(jsonString); // Converting JSON String to JS Object
+
+             console.log(jsobj);
+	
+		or
+
+      	 	doucument.write(jsobj);
+
+2.How to convert JavaScript to JSON object?
+
+- Here are the codes to convert JS to JSON object
+
+            let person = (name: "Amit", age: 22);
+
+            let isongbi = JSON.stringify(person); //converting JS to JSON
+
+        	console.log(jsonObj);
+
+
+Q) What is AJAX?
+
+- AJAX stands for Asynchronous JavaScript and XML.
+
+- AJAX is a technique used in JavaScript to send nad recieve data from a server asynchronously ihtout re-loading the web page (Browser).
+
+- It is commonly used for dynamic content loading in modern web Application(like responsive web age).
+
+Q)  How AJAX Work?
+
+- A authenticate request sent to the server from client.
+
+- The server process the request and send back data(usually in JSON format).
+
+- JavaScript process the response and updates the webpage wihtout refreshing the page.
+
+Methods used in AJAX
+ 
+--------------------------------------------
+
+- .fetch(): send a request to an API.
+
+- .json(): converts the response into JSON Object.
+
+- .then(): handles the recieved data.
+
+- .catch(): handles all occured error.
+
+

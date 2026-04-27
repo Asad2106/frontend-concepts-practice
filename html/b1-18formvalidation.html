@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validaiton</title>
+    <!--Link CSS File-->
+    <link rel="stylesheet" href="/CSS/b1-8formvalidation.css">
+
+</head>
+<body>
+    <!--Link JavaScript File-->
+    <script src="/JavaScript/b1-3formvalidation.js"></script>
+
+    <h2>Form Validaiton Through JavaScript</h2>
+    <form action="/" method="get" name="regis" >
+        <ul>
+             <!-- Field for User Id -->  
+            <li><label for="">User Id : </label></li>
+            <li><input type="text" id="userid" size="15" placeholder="Enter User Name" required></li>
+            
+             <!-- Field for Password -->  
+            <li><label for="">Password : </label></li>
+            <li><input type="password" id="passid" size="15" placeholder="Enter Password" required></li>
+            
+             <!-- Field for Full Name -->  
+            <li><label for="">Name : </label></li>
+            <li><input type="text" id="username" size="30" placeholder="Enter your Name" required></li>
+            
+             <!-- Field for Gender -->  
+            <li><label for="">Gender : </label></li>
+            <li><input type="radio" id="gender-m" >Male</li>
+            <li><input type="radio" id="gender-f" >Female</li>
+            <li><input type="radio" id="gender-t" >Trans</li>
+            
+             <!-- Field for Email -->  
+            <li><label for="" >Email : </label></li>
+            <li><input type="email" id="email" size="30" placeholder="Enter Email Id" required></li>
+            
+             <!-- Field for Known Language -->  
+            <li><label for="">Language :</label></li>
+            <li><input type="checkbox" id="en" value="english"><span>English</span></li>
+            <li><input type="checkbox" id="hn" value="hindi"><span>Hindi</span></li>
+            <li><input type="checkbox" id="tel" value="telugu"><span>Trans</span></li>
+            
+             <!-- Field for Country -->  
+            <li><label for="">Country : </label></li>
+            <li><select id="country">
+                <option selected="" value="default">Select</option>
+                <option value="IN">India</option>
+                <option value="AUS">Australia</option>
+                <option value="PAK">Pakistan</option>
+                <option value="WI">WestIndies</option>
+                <option value="ENG">England</option>
+                <option value="SA">SouthAfrica</option>
+                <option value="SL">SriLanka</option>
+            </select></li>
+
+             <!-- Field for Permanent Address -->  
+            <li><label for="" >Permanent Address: </label></li>
+            <li><textarea id="textarea"></textarea></li>
+                
+            <!-- Field for Pincode -->  
+            <li><label for="" >ZIP : </label></li>
+            <li><input type="text" id="zip"></li>
+             
+            <input type="submit" id="submit" value="submit" onsubmit="return formCheck(); return false" nonvalidate>
+        </ul>
+    </form>
+</body>
+</html>

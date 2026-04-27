@@ -1,0 +1,47 @@
+/* CSS for form Validation */
+body{
+    background-color: silver;
+}
+h2{
+    margin-left: 150px;
+}
+
+form li{
+    list-style: none;
+    margin-bottom: 10px;
+}
+
+form ul li label{
+    float: left;
+    clear: left;
+    width: 100px;
+    text-align: right;
+    margin-right: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    color: black;
+}
+
+/*form ul li span{
+    float: left;
+    margin-bottom: 100px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+*/
+
+input{
+    font-family:'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+select{
+    font-family:'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+submit {
+    margin-left: 25px;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 100px;
+}

@@ -1,0 +1,31 @@
+body{
+    background-color: cornsilk;
+}
+h2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: larger;
+    color: aqua;
+    margin-top: 20px;
+}
+
+h3{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: larger;
+    color: orange;
+    
+}
+
+div{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+    border-style: dotted;
+    border-color: black;
+    padding: 50px;
+    background-color: cadetblue;
+    text-align: center;
+}
+p{
+    color: blue;
+    font-size: large;
+    font-style: italic;
+}

@@ -1,0 +1,30 @@
+.heading{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: center;
+    margin-left: 500px;
+    border-color: lightcoral;
+    color: brown;
+}
+
+body{
+    background-color: rgb(251, 255, 255);
+}
+
+.para{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: larger;
+    border-radius:3%;
+    border-color: lightcyan;
+    margin-left: 250px;
+    color: blueviolet;
+
+}
+
+.page{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: larger;
+    border-radius:3%;
+    border-color: lightcyan;
+    margin-left: 350px;
+    padding-left: 50px;
+}

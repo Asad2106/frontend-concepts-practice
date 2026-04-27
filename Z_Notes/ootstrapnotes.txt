@@ -1,0 +1,110 @@
+Ques: What is Bootstrap?
+
+Ans:
+
+Bootstrap is a popular front-end framework used to design and develop responsive and mobile-first websites quickly.
+
+It provides a collection of pre-designed HTML, CSS, and JavaScript components, making web development more efficient and consistent.
+
+Advantage of Bootstrap
+
+1. Responsive Design :-
+
+It Ensures that websites look good on all screen sizes (Look And Feel).
+
+2. Pre-styled Components :-
+
+ It Includes new desinged buttons, forms, modals, navigation bars, and many more.
+
+3. Grid System :-
+
+ It Uses a flexible 12-column layout system for easy page structuring. 1.e from col-1 to ..... col-12.
+
+4.Cross-browser Compatibility :-
+
+It Works seamlessly across different web browsers i.e(Chore, edge, Mozilla, IE, Netscap etc).
+
+5.Customizable :-
+
+It Can be modified using built-in variables and utility classes (Pre-defined classes).
+
+6. Extensive Documentation :-
+
+It Offers well-documented usage examples and guidelines (In-built).
+
+Q : What is Gird system in Bootstrap?
+
+A: 
+
+- Bootstrap's grid system is a flexible layout system that helps design responsive web pages.
+
+- It is based on a 12-column (From col-1 to col-12) layout and uses a combination of rows (.row) and columns (.col) inside a container.
+
+Advantages of Grid : 
+---------------------------
+1. Uses Flexbox(same as CSS): It ensures responsive behaviour and alignment.
+
+2. 12-col layout: The width of the elements can be adjusted using .col class(pre-defined).
+
+3. Responsive classes: Columns can be customized as screen resolution.
+
+for ex:
+
+	.col -> extra small(<576px)
+
+	.col-sm-> small(>=576)
+
+	.col-md-> medium(>=800)
+
+	.col-lg-> large(>=1000)
+
+	.col-xl -> extra large(>=1250)
+
+	.col-xxl -> extra extra large (>=1400)
+
+
+- Explanation of codes : 
+
+
+- .container → Wraps the content inside a fixed-width or full-width container.
+
+- .row Creates a horizontal row to hold columns.
+
+- .col-md-4 Defines three equal columns on medium (2768px) and larger screens.
+
+- Background Colors (bg-primary, bg-success, bg-danger.) Used for visual distinction.
+
+This layout is responsive, meaning the three columns will stack on top of each other on smaller screens.
+
+
+- Q: What is Componants and Utilities in Bootstrap?
+
+A : Bootstrap Componants :
+
+ - Bootstrap Provides componants (pre-designed)
+
+ - Bootstrap componants are pre-built UI elements such as Buttons,Forms,Alert Box ,etc... 
+
+Bootstrao Navbar and Modals
+---------------------------
+
+The Navbar component in Bootstrap is used for navigation menus in websites and supports responsive design.
+
+  -Basic Navbar
+  -Bootstrap Modals
+     - A Modal is a pop-up small window that apperrs on top of the main  - content
+     - Basically it is used for alert message , forms and confirmation box
+- Navbars with modal Iterations
+
+alert-card then  
+-modals maich -navbar ka
+
+
+
+
+Bootstrap Customization Themes
+---------------------------------
+Customization   Bootstrap themes allows you to change the look and feel of your website without writing everything from scratch. You can do this using:
+   -utilitay classes
+   - Custom  CSS overrides
+   

@@ -1,0 +1,21 @@
+body{
+    background-color: cadetblue;
+}
+
+
+
+h3.hd1red{
+   color: red;
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   font-size: larger;
+}
+h3.hd3green{
+    color: brown; 
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: medium;
+}
+h3.hd2blue{
+    color: orange;
+    font-family: 'Times New Roman', Times, serif ;
+    font-size: x-large;   
+}
